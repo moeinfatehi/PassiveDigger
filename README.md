@@ -34,10 +34,17 @@ PassiveDigger is a comprehensive Burp Suite extension designed for passive analy
 - Security Headers check
 
 ## Build From Source Code
-1. To build the project, you need <a href="https://gradle.org/install/">Gradle</a> installed.</br>
+1. Install a JDK, version 17 or newer. You do not need Gradle: the repository
+   ships a Gradle wrapper that fetches the right version on first run.
 2. Clone the repository</br>`git clone https://github.com/moeinfatehi/PassiveDigger`
-3. Open the main directory of the project (where build.gradle file exists) and run: `gradle makeJar`
-4. The Jar file will be generated in "build/libs/PassiveDigger.jar"
+3. Open the main directory of the project (where build.gradle file exists) and run `./gradlew makeJar`
+   (`gradlew.bat makeJar` on Windows).
+4. The jar file will be generated at `build/libs/PassiveDigger.jar`. That is the file to
+   load into Burp.
+
+The build deliberately does not package the Burp Extender API into the jar. Burp provides
+those interfaces itself, and a jar that carries its own copy of them will be refused by
+Burp's extension loader.
 
 ## Installation
 
