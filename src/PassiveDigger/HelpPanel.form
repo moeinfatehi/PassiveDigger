@@ -137,7 +137,7 @@
                           <Data value="Github"/>
                         </Column>
                         <Column editable="false" title="Input Fuzzer" type="java.lang.Object">
-                          <Data value="0.1"/>
+                          <Data value="2.0.0"/>
                           <Data value="Moein Fatehi"/>
                           <Data value="moein.fatehi@gmail.com"/>
                           <Data value="@MoeinFatehi"/>
